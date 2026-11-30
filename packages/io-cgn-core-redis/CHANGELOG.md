@@ -1,5 +1,11 @@
 # @pagopa/io-cgn-core-redis
 
+## 0.3.0
+
+### Minor Changes
+
+- ba3daf8: Remove the password and single-node Redis clients: only a cluster is supported, with Entra ID authentication over TLS by default or a plain cluster when `entraIdEnabled` is `false`
+
 ## 0.2.0
 
 ### Minor Changes
