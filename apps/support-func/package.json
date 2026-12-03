@@ -2,7 +2,7 @@
   "name": "support-func",
   "description": "Functions exposed to user support",
   "author": "IO CGN",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "license": "MIT",
   "main": "dist/src/main.js",
   "files": [
