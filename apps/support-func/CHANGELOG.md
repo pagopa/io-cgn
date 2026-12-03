@@ -1,5 +1,11 @@
 ### Changelog
 
+## 1.1.0
+
+### Minor Changes
+
+- 18a4940: Add `GetCGNStatus` endpoint (`POST /status`) returning the CGN status as ACTIVE, NOT_ACTIVE or PENDING
+
 ## 1.0.3
 
 ### Patch Changes
