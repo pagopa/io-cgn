@@ -6,6 +6,7 @@
 
 import { app } from "@azure/functions";
 
+import { GetCgnStatus } from "../GetCGNStatus/handler";
 import { GetUserInfo } from "../GetUserInfo/handler";
 import { Info } from "../Health/handler";
 import { USER_CGN_COLLECTION_NAME, UserCgnModel } from "../models/user_cgn";
@@ -56,6 +57,13 @@ app.http("GetUserInfo", {
   handler: GetUserInfo(userCgnModel, userEycaModel),
   methods: ["POST"],
   route: "api/v1/cgn-support/user-info",
+});
+
+app.http("GetCGNStatus", {
+  authLevel: "function",
+  handler: GetCgnStatus(userCgnModel),
+  methods: ["POST"],
+  route: "api/v1/cgn-support/status",
 });
 
 app.http("Health", {

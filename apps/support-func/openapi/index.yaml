@@ -47,9 +47,50 @@ paths:
           content:
             application/json:
               schema:
-                $ref: "#/components/schemas/ProblemJson"             
+                $ref: "#/components/schemas/ProblemJson"
+  /status:
+    post:
+      summary: Get user's CGN status
+      description: "Retrieves whether the user's CGN is active, not active or still pending"
+      operationId: getCgnStatus
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/FiscalCodePayload"
+      responses:
+        "200":
+          description: CGN status.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CgnStatus"
+        "400":
+          description: Bad Request, maybe body payload is not valid.
+          content: {}
+        "401":
+          description: Wrong or missing function key.
+          content: {}
+        "500":
+          description: Service unavailable.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ProblemJson"
 components:
   schemas:
+    CgnStatus:
+      type: object
+      properties:
+        status:
+          type: string
+          enum:
+            - ACTIVE
+            - NOT_ACTIVE
+            - PENDING
+      required:
+        - status
     FiscalCodePayload:
       type: object
       properties:
@@ -57,7 +98,7 @@ components:
           $ref: '#/components/schemas/FiscalCode'
       required:
         - fiscal_code
-      example: | 
+      example: |
         {
           "fiscal_code": "AAABBB00C00D000E"
         }
@@ -161,7 +202,7 @@ components:
         - $ref: "#/components/schemas/CardActivated"
         - $ref: "#/components/schemas/CardRevoked"
         - $ref: "#/components/schemas/CardExpired"
-      x-example: 
+      x-example:
         status: ACTIVATED
         activation_date: "2021-10-13T00:00:00.000Z"
         expiration_date: "2030-10-13T00:00:00.000Z"
@@ -215,7 +256,7 @@ components:
         - $ref: "#/components/schemas/EycaCardActivated"
         - $ref: "#/components/schemas/EycaCardRevoked"
         - $ref: "#/components/schemas/EycaCardExpired"
-      x-example: 
+      x-example:
         status: ACTIVATED
         activation_date: "2021-10-13T00:00:00.000Z"
         expiration_date: "2030-10-13T00:00:00.000Z"
