@@ -285,5 +285,5 @@ variable "jwt_public_key" {
 variable "min_bucket_csv_rows" {
   type        = string
   description = "The minimun amount of rows to load a csv bucket file"
-  default     = "10000"
+  default     = "1000"
 }
