@@ -14,7 +14,7 @@ on:
 
 jobs:
   infra_review_uat:
-    uses: pagopa/dx/.github/workflows/infra_plan.yaml@main
+    uses: pagopa/dx/.github/workflows/infra_plan.yaml@5b00150144ebe5cfed4c8ca396fbac51ce08a80b # main
     name: Infra review PE UAT
     secrets: inherit
     with:
@@ -25,7 +25,7 @@ jobs:
       use_labels: true
 
   infra_review_prod:
-    uses: pagopa/dx/.github/workflows/infra_plan.yaml@main
+    uses: pagopa/dx/.github/workflows/infra_plan.yaml@5b00150144ebe5cfed4c8ca396fbac51ce08a80b # main
     name: Infra review PE PROD
     secrets: inherit
     with:
