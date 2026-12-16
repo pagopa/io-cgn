@@ -3,13 +3,15 @@ This is a monorepo that contains all the backend microservices and functionaliti
 
 ## Devcontainer
 
-Open the repository in VS Code and run **Dev Containers: Reopen in Container**. It provides Node 22, pnpm (via corepack), Azure Functions Core Tools, Terraform and the pre-commit hooks, plus these services reachable from the workspace container:
+Open the repository in VS Code and run **Dev Containers: Reopen in Container**. It provides Node 24, pnpm (via corepack), Azure Functions Core Tools, Terraform and the pre-commit hooks, plus these services reachable from the workspace container:
 
 | Service | Host | Ports |
 | --- | --- | --- |
 | Azurite | `azurite` | 10000 (blob), 10001 (queue), 10002 (table) |
 | Cosmos DB emulator | `cosmosdb` | 8081 |
 | Redis | `redis` | 6379 |
+
+The image installs `pre-commit` from Debian, and devcontainer setup registers the Git hooks after installing workspace dependencies.
 
 ## Shared packages
 
