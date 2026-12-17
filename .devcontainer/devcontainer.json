@@ -19,7 +19,6 @@
   },
   "initializeCommand": "sh ./.devcontainer/scripts/export-devcontainer-ca.sh || echo Windows host requires WSL or a POSIX shell for certificate export",
   "features": {
-    "ghcr.io/devcontainers-extra/features/pre-commit:2": {},
     "ghcr.io/devcontainers/features/azure-cli:1": {},
     "ghcr.io/jlaundry/devcontainer-features/azure-functions-core-tools:1": {},
     "ghcr.io/devcontainers/features/github-cli:1": {},
@@ -31,7 +30,7 @@
     },
     "ghcr.io/pagopa/devcontainer-features/trivy:1": {},
     "ghcr.io/devcontainers/features/node:1": {
-      "version": "22",
+      "version": "24",
       "installYarnUsingApt": false,
       "pnpmVersion": "none",
       "nvmInstallPath": "/opt/nvm"

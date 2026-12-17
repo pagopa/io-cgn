@@ -3,7 +3,7 @@ FROM mcr.microsoft.com/devcontainers/base:debian@sha256:da67c59f82e057e0ccb81ec7
 USER root
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends ca-certificates \
+    && apt-get install -y --no-install-recommends ca-certificates pre-commit \
     && rm -rf /var/lib/apt/lists/*
 
 COPY certs/ /tmp/devcontainer-certs/
