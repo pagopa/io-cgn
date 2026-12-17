@@ -1,5 +1,11 @@
 ### Changelog
 
+## 2.0.0
+
+### Major Changes
+
+- 28fd873: Upgrade Support to Node.js 24.24.0.
+
 ## 1.1.0
 
 ### Minor Changes
