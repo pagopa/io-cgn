@@ -1,5 +1,12 @@
 ### Changelog
 
+## 4.5.1
+
+### Patch Changes
+
+- Updated dependencies [8cb9f7b]
+  - @pagopa/io-cgn-core-redis@1.0.0
+
 ## 4.5.0
 
 ### Minor Changes

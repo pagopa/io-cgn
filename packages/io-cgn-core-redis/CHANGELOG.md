@@ -1,5 +1,11 @@
 # @pagopa/io-cgn-core-redis
 
+## 1.0.0
+
+### Major Changes
+
+- 8cb9f7b: Upgrade Merchant to Node.js 24.24.0 and use Node.js 24 types in the shared Redis package.
+
 ## 0.3.0
 
 ### Minor Changes
