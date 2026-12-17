@@ -2,7 +2,7 @@
   "name": "merchant-func",
   "description": "Functions exposed to the merchants with API integration",
   "author": "IO team",
-  "version": "4.3.0",
+  "version": "5.0.0",
   "license": "MIT",
   "type": "module",
   "files": [
