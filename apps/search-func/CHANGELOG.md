@@ -1,5 +1,11 @@
 ### Changelog
 
+## 4.0.0
+
+### Major Changes
+
+- e2e9e71: Release Search as a major version to align with the other Node.js 24 upgrades. Search already targets Node.js 24, so no additional runtime changes are needed.
+
 ## 3.8.2
 
 ### Patch Changes
