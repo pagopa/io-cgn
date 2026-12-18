@@ -20,6 +20,6 @@ jobs:
     runs-on: ubuntu-24.04
 
     steps:
-      - uses: actions/labeler@main
+      - uses: actions/labeler@720a775701cf71475f3dc6170f56983c53e560da # main
         with:
           sync-labels: true
