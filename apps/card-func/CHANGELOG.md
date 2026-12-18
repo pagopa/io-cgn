@@ -1,5 +1,11 @@
 ### Changelog
 
+## 5.0.0
+
+### Major Changes
+
+- e2e9e71: Upgrade Card to Node.js 24.24.0 and set its Azure Functions runtime to Node.js 24.
+
 ## 4.5.1
 
 ### Patch Changes
