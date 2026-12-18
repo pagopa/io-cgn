@@ -1,5 +1,11 @@
 ### Changelog
 
+## 3.8.2
+
+### Patch Changes
+
+- 8894ab2: Upgrade Search to Node.js 24.24.0.
+
 ## 3.8.1
 
 ### Patch Changes
